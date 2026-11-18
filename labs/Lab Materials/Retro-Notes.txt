@@ -1,0 +1,63 @@
+FRESHCART TEAM RETROSPECTIVE NOTES
+Copied from the online whiteboard. Sticky notes are typed as written.
+All names are fictional.
+
+==================================================
+RETRO 1: SPRINT 3 (Oct 16)
+Facilitator: Dana Whitaker
+Attendees: Priya Raman, Marcus Bell, Elena Ortiz, Tom Hale, Aisha Okafor, Jordan Avery (stayed for first 15 min)
+==================================================
+
+WHAT WENT WELL
+- Push notification framework shipped, nice work Elena
+- Marcus and Tom jumped on the payment outage fast
+- Holiday banner done in a day
+- Good pairing between Priya and Aisha on the ETA spike
+
+WHAT DID NOT GO WELL
+- Payment provider outage ate the whole first week
+- Marcus was on support calls for 4 days and nobody covered his stories
+- Too much work added mid-sprint, nobody said no
+- Jordan came to Daily Scrum 3 times and asked for status, team felt watched
+- Tom never updates the board, I had no idea the driver handoff was blocked
+- We planned 40 points again. We never finish 40 points
+- Store hours story removed with no conversation
+- Aisha's promo code story carried over again because of review delays
+- Code reviews wait 2 days or more
+
+IDEAS / ACTIONS
+- Rotate a support person each sprint so the rest of the team can focus
+- Plan to our real average, not to what we hope
+- Ask Jordan to come to Sprint Review instead of Daily Scrum
+- Add a blocked column to the board
+- Review pull requests within 1 day
+
+==================================================
+RETRO 2: SPRINT 5 (Nov 13)
+Facilitator: Dana Whitaker
+Attendees: Priya Raman, Marcus Bell, Elena Ortiz, Tom Hale, Aisha Okafor
+==================================================
+
+WHAT WENT WELL
+- Support rotation worked. Elena took it this sprint and the rest of us focused
+- Reorder and substitution rules shipped
+- Planning to 39 was still too much but better than before
+- Priya's ETA logging found the negative minutes bug quickly
+- Blocked column helps a lot
+
+WHAT DID NOT GO WELL
+- Driver app handoff blocked for the 3rd sprint. Vendor still has not sent production keys
+- Marcus is frustrated because the handoff is always "his" story and it looks like he never finishes anything
+- Sprint 4 release sat 2 weeks waiting for CAB approval. Customers did not see our work
+- CAB now wants a 10 page release document every time
+- Tom said in Daily Scrum that Aisha's code "always breaks something", that felt personal
+- Code reviews still slow, average about 2 days
+- Nobody estimated the negative minutes bug
+
+IDEAS / ACTIONS
+- Escalate the vendor keys to Jordan with a deadline
+- Split the driver handoff story so we can finish parts without the vendor
+- Ask CAB for a fast path for small, low-risk releases
+- Team working agreement for how we give feedback in Daily Scrum
+- Estimate every item, even bugs, before it enters a sprint
+- Pair on code reviews for 30 minutes after lunch
