@@ -96,6 +96,9 @@ By the end of this lab you will be able to:
 
 3. Open Edge or Chrome. Go to **copilot.cloud.microsoft** (or **m365.cloud.microsoft/chat**).
 4. Sign in with your **Microsoft 365 work account**. Check that you see the **Work** label or the green shield. This means your chat is protected by your organization.
+
+> If m365.cloud.microsoft/chat is unavailable, simply use copilot in Excel with Chat mode
+
 5. Paste the same prompt into Microsoft Copilot Chat and press **Enter**.
 6. Put the two answers side by side. Fill in this table together.
 
