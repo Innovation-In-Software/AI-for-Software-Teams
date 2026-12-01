@@ -1,5 +1,7 @@
 # AI for Software Teams
 
+[login info](https://docs.google.com/spreadsheets/d/1lHAY7yPz6qw164r2Q0jUiyULjY1JBDvWfKyjoF1VcQs/edit?gid=1939944901#gid=1939944901)
+
 A one-day, hands-on course that gives every member of a Scrum team practical AI skills for their role. Product Owners, Scrum Masters, and Developers learn how to use AI tools in their daily work, and where a human must stay in charge.
 
 Throughout the day, teams of 3 to 4 work on **FreshCart**, a fictional grocery delivery app that needs a turnaround. The lead role rotates in each lab, so everyone practices AI from more than one point of view.
