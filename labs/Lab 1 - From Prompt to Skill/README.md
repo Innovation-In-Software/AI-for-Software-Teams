@@ -30,7 +30,7 @@ By the end of this lab you will be able to:
 
 **Accounts** (your instructor gives you these)
 
-- ChatGPT account
+- ChatGPT account (use other way to login and enter provided API key; skip setup)
 - Microsoft 365 work account
 
 **Files** in `C:\LabFiles\Lab Materials`
