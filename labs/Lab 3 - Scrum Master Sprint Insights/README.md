@@ -77,7 +77,7 @@ By the end of this lab you will be able to:
 3. On the **Home** tab, click **Copilot**. Choose **Allow editing** if you see it.
 
 **Task 1: Build the sprint metrics**
-
+> Velocity is the total story points the team finished in a sprint, and story points are the team's size estimate for each item. Copilot can count the wrong rows, so check one sprint yourself.
 4. Write a prompt for Copilot that builds a **Sprint Metrics** sheet from the Sprint History sheet. You want, for each sprint: points planned, points added mid-sprint, points completed (velocity), items and points carried over, and the percent of the plan completed. Add the average velocity and a chart.
 
    **Good looks like:** one row for each of Sprints 1 to 5. Completed points count only items whose **Outcome** is Done. Planned points leave out items added mid-sprint. Blank Story Points are listed, not guessed.
