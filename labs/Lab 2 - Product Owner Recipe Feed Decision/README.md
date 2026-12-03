@@ -24,8 +24,6 @@ As the PO team, you will listen to what customers say, build your own backlog fr
 - Your own backlog of 8 to 10 user stories, built from customer evidence
 - A ranked backlog, a Sprint 6 plan, and a Sprint 6 goal
 - A reply to Casey, written from a PO stance and backed by your data
-- An import file for your team's tracker, made with AI and checked by you
-- A quick check of what the AI got wrong
 
 ## Objectives
 
@@ -36,7 +34,6 @@ By the end of this lab you will be able to:
 - **Create** a backlog of user stories from customer evidence with AI help.
 - **Prioritize** a backlog and **plan** a sprint, keeping every decision with the PO.
 - **Apply** a Product Owner stance to answer a stakeholder with data.
-- **Audit** AI output for made-up numbers, unsupported assumptions, and decisions that belong to the PO.
 
 ## Before you start
 
@@ -57,8 +54,7 @@ By the end of this lab you will be able to:
 | Step | Where |
 |---|---|
 | 2.1 | ChatGPT desktop app |
-| 2.2 to 2.6 | One Excel workbook, with Copilot and the ChatGPT add-in |
-| 2.7 | Look back at what you made |
+| 2.2 to 2.5 | One Excel workbook, with Copilot and the ChatGPT add-in |
 
 ---
 
@@ -92,11 +88,10 @@ By the end of this lab you will be able to:
 
 > Covers: **AI tools for understanding the audience**
 
-1. Open Edge or Chrome and go to **office.com**. Sign in with your Microsoft 365 work account.
-2. Click **OneDrive** in the left app bar (or **My Content**).
-3. Click **Upload > Files**. Select `C:\LabFiles\Lab Materials\Customer-Feedback.xlsx`.
-4. Click the uploaded file to open it in **Excel for the web**. You see 60 rows on the **Feedback** sheet. You use this one workbook for steps 2.2 to 2.6.
-5. On the **Home** tab, click **Copilot**. If you see a mode menu, choose **Allow editing**.
+1. Open Edge or Chrome and go to **onedrive.com**. Sign in with your Microsoft 365 work account.
+2. Click **Upload > Files**. Select `C:\LabFiles\Lab Materials\Customer-Feedback.xlsx`.
+3. Click the uploaded file to open it in **Excel for the web**. You see 60 rows on the **Feedback** sheet. You use this one workbook for steps 2.2 to 2.5.
+4. On the **Home** tab, click **Copilot**. If you see a mode menu, choose **Allow editing**.
 
 **Task 1: Find the themes**
 
@@ -239,108 +234,6 @@ A PO can answer a stakeholder in different ways, called stances.
 
 ---
 
-## Step 2.6: Get it into your tracker
-
-> Covers: **AI tools for planning, tracking, and execution**
-
-Most teams track work in a tool like Jira, Azure DevOps, or Monday.com. Retyping every story into it is toil, so let AI do the copying.
-
-**Task 7: Track it**
-
-1. On the **Our Backlog** sheet, add a **Status** column. The PO sets **Sprint 6** for the stories in your Sprint 6 plan and **Backlog** for the rest.
-2. Add a **Notes** column. In the recipe feed row, the PO writes one sentence that explains the decision, for example `Not in Sprint 6. No customer feedback asks for it. Revisit after a small test.`
-
-**Task 8: Make an import file**
-
-3. Pick the tracker your company uses. If you are not sure, pick Jira.
-4. Write a prompt for Copilot or the ChatGPT add-in that copies **Our Backlog** to a new sheet named **Tracker Import**, laid out the way your tracker expects a CSV import file.
-
-   **Good looks like:** one row per story. The story and its acceptance criteria are in the description. Story Points and Status are kept. The column names match your tracker. No words, criteria, or numbers are changed.
-
-   <details>
-   <summary>Example prompt</summary>
-
-   ```text
-   Create a new sheet named Tracker Import from the Our Backlog sheet, ready to import into Jira as a CSV file. One row per story. Columns: Summary (the Title), Issue Type (Story), Description (the Story, then the Acceptance Criteria), Story Points, Sprint (Sprint 6 or blank), Labels (the main theme). Do not change any text or numbers.
-   ```
-
-   </details>
-
-5. Check the AI's copy. Pick 2 stories and compare them with **Our Backlog** word for word. Did any criteria, points, or numbers change?
-6. Click the **Tracker Import** sheet. Click **File > Export > Download as CSV**. This is the file you would import into your tracker. You do not import it in this lab.
-
-**Expected result:** Our Backlog shows which stories are in Sprint 6 and why the recipe feed waits. A Tracker Import sheet and a downloaded CSV are ready for your team's tracker, checked by a person.
-
-> **Why this matters:** AI is great at reformatting, but a criterion lost in the copy becomes a requirement nobody tests. In Lab 4 you see what happens when acceptance criteria and code do not match.
-
----
-
-## Step 2.7: Check the AI
-
-> Covers: **Cautions for Product Owners**
-
-Look back at your ChatGPT chat and your workbook. As a team, answer these questions out loud. Fix anything you find where it is.
-
-1. **Did AI use a number that is not in the brief or the feedback?** Check the reply to Casey, the Reason column, and the persona.
-2. **Is the evidence real?** Pick one story. Open 2 of its feedback IDs on the Feedback sheet. Do they really support the story?
-3. **Did the persona assume something with no feedback ID?** For example an age, a job, or an income.
-4. **Did AI make a call that belongs to the PO?** For example the order, the Sprint 6 plan, or the answer to Casey.
-
-**Expected result:** The team found at least one problem and fixed it. The PO can say which decisions they made, not the AI.
-
-> **Why this matters:** AI writes with confidence even when it is guessing. A made-up number in a reply to a VP is hard to take back.
-
----
-
-## Step 2.8: Team share-out
-
-The PO shares for the team.
-
-- What is your product vision and product goal?
-- What are your top 3 stories, and which customer feedback led to them?
-- What is your Sprint 6 goal, and where did the recipe feed land?
-- Which stance did you use with Casey?
-- What did your AI check catch?
-
----
-
-## If you finish early: Build a user-story skill
-
-In step 2.3 your team agreed on what a good story looks like. A skill can package that standard so every story comes out the same way, the same idea as your `status-report` skill from Lab 1.
-
-One person does this on their own machine and shares their screen.
-
-1. Copy `C:\LabFiles\Lab Materials\Customer-Feedback.xlsx` into your `Documents\lab1` folder.
-2. Open the **ChatGPT** desktop app, choose **Codex**, and open your `lab1` project. Start a new thread.
-3. Copy this prompt and press **Enter**. Approve each file Codex wants to create.
-
-   ```text
-   $skill-creator Create a skill named user-story in this project at .agents/skills/user-story.
-
-   The skill turns one customer feedback theme into user stories for the FreshCart team. It reads the Feedback sheet in Customer-Feedback.xlsx.
-
-   Every story must have:
-   - a short Title
-   - a Story that says who the shopper is, what they want, and why
-   - 3 Acceptance Criteria in Given, When, Then format
-   - Evidence: the feedback IDs that support it
-   - no story points, because the team sizes stories
-
-   Show the stories in the chat as a table. Do not change Customer-Feedback.xlsx.
-   ```
-
-4. Start a new thread. Copy this prompt and press **Enter**. If Codex asks to run a command to read the Excel file, approve it.
-
-   ```text
-   $user-story Write stories for the Late delivery theme.
-   ```
-
-5. Compare the skill's stories with the ones your team wrote in Excel. Did the skill follow your standard? What did your team fix by hand that the skill does not know yet? Add one of those fixes to the skill's `SKILL.md`.
-
-**Expected result:** A `user-story` skill in `lab1\.agents\skills\user-story`, and a set of stories that meet your team's standard. Your team's standard now lives in a file, not just in people's heads.
-
----
-
 ## Completion checklist
 
 - [ ] Problem summary, a chosen vision, and a product goal the PO owns
@@ -350,9 +243,8 @@ One person does this on their own machine and shares their screen.
 - [ ] Backlog ranked, Sprint 6 planned to about 24 points, and a Sprint 6 goal chosen
 - [ ] Recipe feed decision made by the PO
 - [ ] Reply to Casey written from a stance, and a second stance compared
-- [ ] Status and Notes added, with the recipe feed decision recorded
-- [ ] Tracker Import sheet checked and downloaded as CSV
-- [ ] AI check done and at least one fix made
+
+**You are done with Lab 2.**
 
 ## Troubleshooting
 
@@ -364,6 +256,4 @@ One person does this on their own machine and shares their screen.
 | The **ChatGPT** add-in is not in **Home > Add-ins** | Click **Add-ins > More Add-ins**, search for **ChatGPT**, and click **Add**. If your organization blocks add-ins, ask your instructor. As a fallback, use the ChatGPT desktop app and paste the Summary table into your prompt. |
 | The ChatGPT add-in will not sign in | Allow pop-ups for office.com. Sign in with your ChatGPT account, not your Microsoft account. |
 | The reply to Casey has no real numbers | Select the table on the **Summary** sheet first, then run the prompt again. |
-| I cannot find **Download as CSV** | Click **File > Export**. If it is not there, click **File > Save As > Download a Copy**. The .xlsx file can be imported by most trackers too. |
-| `$user-story` is not found (extension) | Make sure Codex is open on your `lab1` project. Type `/` and look for the skill in the list. |
 | A button or menu has moved | Microsoft 365 changes often. Look for the same word in the nearest menu. In Excel, use the **Search** box at the top. |
