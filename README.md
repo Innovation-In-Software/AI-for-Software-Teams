@@ -1,6 +1,6 @@
 # AI for Software Teams
 
-[login info](https://docs.google.com/spreadsheets/d/1s03ppdXHLpGXbLYvdoWF8lnR3zYRwFAQMyuSe3I2rX4/edit?usp=sharing)
+[login info](https://docs.google.com/spreadsheets/d/1WuxlZFgDoQijZnuhNcmmbSaM5Zet6302qrwmX-xpylE/edit?usp=sharing)
 
 A one-day, hands-on course that gives every member of a Scrum team practical AI skills for their role. Product Owners, Scrum Masters, and Developers learn how to use AI tools in their daily work, and where a human must stay in charge.
 
